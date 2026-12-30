@@ -13,7 +13,7 @@ import android.widget.TextView;
 
 public class RadioActivity extends Activity {
 
-    private static final String STREAM_URL = "https://c22.radioboss.fm:8291/stream";
+    private static final String STREAM_URL = "https://myradio24.org/73084";
 
     private MediaPlayer mp;
     private AudioManager am;

@@ -16,7 +16,7 @@
 Одноэкранное «киоск»-приложение для Android TV: название станции и одна большая
 кнопка play/pause — чтобы радио включалось одним нажатием на пульте.
 
-**Станция:** Radio Mantra, стрим `https://c22.radioboss.fm:8291/stream`.
+**Станция:** Radio Mantra, стрим `https://myradio24.org/73084` (официальный поток с сайта радиостанции; с v1.2 вместо `https://c22.radioboss.fm:8291/stream`, который деградировал до ~1 КБ/с).
 До «В эфире» после запуска ~10 с (медленный старт стрима).
 
 ### Поведение
@@ -52,6 +52,10 @@ JDK 17. Цепочка:
 Готовый APK: `dist/mantra-v1.apk` (подписан, выровнен, `apksigner verify` — чисто).
 
 ### История версий
+- **v1.2 (2026-12-30):** новый источник звука — официальный стрим станции
+  `https://myradio24.org/73084` (его же использует плеер на радиomantra.ru). Старый
+  `c22.radioboss.fm:8291/stream` к этому моменту отдавал ~1 КБ/с и не годился для
+  прослушивания. Проверено: стрим 200/audio-mpeg, в эфире на ТВ К2.
 - **v1.1 (2026-12-30):** иконка приложения — фирменный знак станции (Ом и лотос на
   сине-бирюзовом фоне), квадратный PNG для всех плотностей mipmap mdpi–xxxhdpi.
   Функциональность не изменилась; подпись та же, обновление ставится поверх v1
@@ -65,7 +69,7 @@ JDK 17. Цепочка:
 A single-screen "kiosk" player for Android TV: the station name and one big
 play/pause button, so the radio starts with a single remote press.
 
-**Station:** Radio Mantra, stream `https://c22.radioboss.fm:8291/stream`.
+**Station:** Radio Mantra, stream `https://myradio24.org/73084` (the station's official stream from its website; since v1.2, replacing `https://c22.radioboss.fm:8291/stream`, which degraded to ~1 KB/s).
 Time to "on air" after launch is ~10 s (slow stream start).
 
 ### Behaviour
@@ -102,6 +106,10 @@ signing key lets you update the app without reinstalling.
 Prebuilt APK: `dist/mantra-v1.apk` (signed, aligned, `apksigner verify` clean).
 
 ### Version history
+- **v1.2 (2026-12-30):** new audio source — the station's official stream
+  `https://myradio24.org/73084` (the same one the player on radiomantra.ru uses).
+  The old `c22.radioboss.fm:8291/stream` was degraded to ~1 KB/s by then and
+  unusable for listening. Verified: stream 200/audio-mpeg, on air on the K2 TV.
 - **v1.1 (2026-12-30):** app icon — the station's emblem (Om and lotus on a
   blue-turquoise background), square PNGs for all mipmap densities mdpi–xxxhdpi.
   No functional changes; same signing key, so the update installs over v1
