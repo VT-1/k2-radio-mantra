@@ -1,6 +1,6 @@
 # K2 Radio Kiosk — Radio Mantra
 
-**Пакет:** `com.al.k2mantra` · **minSdk 21 / targetSdk 34** · **Собрано:** 2026-11-19
+**Пакет:** `com.al.k2mantra` · **minSdk 21 / targetSdk 34** · **Собрано:** 2026-11-19 (v1), 2026-12-30 (v1.1)
 
 > **AI-generated / Сгенерировано ИИ** — приложение написано, собрано и проверено
 > ИИ-агентом (Hermes Agent, LLM **Qwen3.8-27B-Uncensored-Q4_K_M**) на реальном
@@ -51,6 +51,13 @@ JDK 17. Цепочка:
 `resources.arsc` упаковывается без сжатия (требование API 30+).
 Готовый APK: `dist/mantra-v1.apk` (подписан, выровнен, `apksigner verify` — чисто).
 
+### История версий
+- **v1.1 (2026-12-30):** иконка приложения — фирменный знак станции (Ом и лотос на
+  сине-бирюзовом фоне), квадратный PNG для всех плотностей mipmap mdpi–xxxhdpi.
+  Функциональность не изменилась; подпись та же, обновление ставится поверх v1
+  без переустановки.
+- **v1 (2026-11-19):** первый релиз.
+
 ---
 
 ## English
@@ -93,3 +100,10 @@ Keystore: `build/ks.jks` (store/key password: `android`, alias: `k2`) — one
 signing key lets you update the app without reinstalling.
 `resources.arsc` is stored uncompressed (required for API 30+).
 Prebuilt APK: `dist/mantra-v1.apk` (signed, aligned, `apksigner verify` clean).
+
+### Version history
+- **v1.1 (2026-12-30):** app icon — the station's emblem (Om and lotus on a
+  blue-turquoise background), square PNGs for all mipmap densities mdpi–xxxhdpi.
+  No functional changes; same signing key, so the update installs over v1
+  without a reinstall.
+- **v1 (2026-11-19):** first release.

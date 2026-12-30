@@ -4,3 +4,4 @@ dexout/
 app.apk
 app-aligned.apk
 *.idsig
+build_out/
